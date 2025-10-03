@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>
+        ReactDiff: Fundamental Multiple Appropriate Facial Reaction Diffusion Model   </title>
+    <meta content="ReactDiff" property="og:title" />
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+    <script defer src="assets/js/fontawesome.all.min.js"></script>
+</head>
+
+<body style="text-align: center;">
+    <div class="n-header">
+    </div>
+    <div class="hero-section">
+        <video class="hero-background-video" autoplay muted loop playsinline>
+            <source src="assets/media/scrolling.mp4" type="video/mp4">
+        </video>
+        <div class="hero-content">
+            <h1 class="main-title">
+                ReactDiff: Fundamental Multiple Appropriate Facial Reaction Diffusion Model
+            </h1>
+            <div class="conference-badge">ACM MM 2025</div>
+        
+        <div class="authors-section">
+            <div class="authors-list">
+                <div class="author-item">
+                    <a href="https://scholar.google.com/citations?hl=en&user=h0IdnhUAAAAJ" target="_blank" class="author-name">Cheng Luo<sup>1</sup></a>
+                </div>
+                <div class="author-item corresponding-author">
+                    <a href="https://scholar.google.com/citations?hl=en&user=ZKSL1IcAAAAJ" target="_blank" class="author-name">Siyang Song<sup>2</sup></a>
+                    <span class="corresponding-badge">Corresponding author</span>
+                </div>
+                <div class="author-item">
+                    <a href="https://scholar.google.com/citations?hl=en&user=LGcOLREAAAAJ" target="_blank" class="author-name">Siyuan Yan<sup>1</sup></a>
+                </div>
+                <div class="author-item">
+                    <a href="https://scholar.google.com/citations?user=9keYqYsAAAAJ&hl=en" target="_blank" class="author-name">Zhen Yu<sup>1</sup></a>
+                </div>
+                <div class="author-item">
+                    <a href="https://scholar.google.com/citations?user=Q0gUrcIAAAAJ&hl=en" target="_blank" class="author-name">Zongyuan Ge<sup>1</sup></a>
+                </div>
+            </div>
+            
+            <div class="affiliations">
+                <span class="affiliation-item"><sup>1</sup><a href="https://www.monash.edu/" target="_blank">Monash University</a></span>
+                <span class="affiliation-item"><sup>2</sup><a href="https://www.exeter.ac.uk/" target="_blank">University of Exeter</a></span>
+            </div>
+            
+            <div class="action-buttons">
+                <a href="https://github.com/lingjivoo/ReactDiff" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-github"></i> GitHub Repository
+                </a>
+                <a href="#abstract" class="btn btn-secondary">
+                    <i class="fas fa-scroll"></i> Read Abstract
+                </a>
+            </div>
+        </div>
+        </div>
+    </div>
+
+    <div class="n-article">
+        <div class="n-page video">
+            <video class="centered shadow" width="100%" controls>
+                <!-- t=0.001 is a hack to make iPhone show video thumbnail -->
+                <source src="assets/media/video-1.mp4#t=0.001" type="video/mp4"/>
+            </video>
+            <div class="videocaption">
+                <div>
+                    ReactDiff <span class="emph">online</span> generates <span class="emph">appropriate</span> facial reactions with <span class="emph">natural</span> expressions and <span class="emph">the human pace of expression changes</span> in response to speaker behaviour.
+                </div>   
+            </div>
+        </div>
+
+        <h2 id="abstract">
+            Abstract
+        </h2>
+        <p>
+The automatic generation of diverse and human-like facial reactions in dyadic dialogue remains a critical challenge for human-computer interaction systems. Existing methods fail to model the stochasticity and dynamics inherent in real human reactions. To address this, we propose ReactDiff, a novel temporal diffusion framework for generating diverse facial reactions appropriate for a given dialogue context. Our key insight is that plausible human reactions demonstrate smoothness, and coherence over time, and conform to constraints imposed by human facial anatomy. To achieve this, ReactDiff incorporates two vital constraints into the diffusion process: i) facial motion velocity priors and ii) facial action unit dependencies. These constraints guide the model toward realistic human reaction manifolds, avoiding visually unrealistic jitters, unstable transitions, unnatural expressions, and other artifacts. Extensive experiments on the REACT2024 dataset demonstrate that our approach not only achieves state-of-the-art reaction quality but also excels in diversity and reaction appropriateness. Our code will be made publicly available.
+        </p>
+
+        <h2 id="results">
+            Results
+        </h2>
+
+        <h3 class="results">
+            Generated Facial Reactions to Different Speaker Behaviours
+        </h3>
+        <video class="centered shadow video_without_cap" width="100%" controls>
+            <!-- t=0.001 is a hack to make iPhone show video thumbnail -->
+            <source src="assets/media/video-2.mp4#t=0.001" type="video/mp4" />
+        </video>
+
+                <video class="centered shadow video_without_cap" width="100%" controls>
+            <!-- t=0.001 is a hack to make iPhone show video thumbnail -->
+            <source src="assets/media/video-3.mp4#t=0.001" type="video/mp4" />
+        </video>
+               <video class="centered shadow video_without_cap" width="100%" controls>
+            <!-- t=0.001 is a hack to make iPhone show video thumbnail -->
+            <source src="assets/media/video-4.mp4#t=0.001" type="video/mp4" />
+        </video>
+        <h3 class="results" id="sample">
+            Multiple Facial Reaction Samples to the Given Speaker Behaviour
+        </h3>
+        <video class="centered shadow video_without_cap" width="100%" controls>
+            <!-- t=0.001 is a hack to make iPhone show video thumbnail -->
+            <source src="assets/media/video-7.mp4#t=0.001" type="video/mp4" />
+        </video>
+        
+        <div class="videocaption">
+            <div>ReactDiff online generates different reactions (reaction 1, 2,3) to the given speaker behaviour.</div>
+        </div>
+        <h3 class="results" id="sample">
+            Comparison with the state-of-the-art
+        </h3>
+        <video class="centered shadow video_without_cap" width="100%" controls>
+            <!-- t=0.001 is a hack to make iPhone show video thumbnail -->
+            <source src="assets/media/video-8.mp4#t=0.001" type="video/mp4" />
+        </video>
+
+    </div>
+    
+    <div class="n-footer">
+        <div class="footer-content">
+            <p>&copy; 2025 ReactDiff Project. All rights reserved.</p>
+            <p>ACM MM 2025 - Multiple Appropriate Facial Reaction Diffusion Model</p>
+        </div>
+    </div>
+</body>
+
+</html>
